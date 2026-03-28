@@ -1,0 +1,6 @@
+# Workshop runtime dependencies (official Anthropic / MCP Python SDK)
+mcp[cli]>=1.0.0
+python-dotenv>=1.0.0
+
+# Dev / testing (optional: pip install -r requirements-dev.txt or use pyproject optional dev)
+pytest>=8.0.0
